@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 300" fill="none" stroke-linecap="round">
+<defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<g stroke="#ffb06a" transform="translate(260 0) scale(-1 1)">
+<path d="M-6 112C62 122 96 184 86 246c-4 24 20 44 62 58" stroke-width="7" opacity=".32" filter="url(#g)"/>
+<path d="M-6 112C62 122 96 184 86 246c-4 24 20 44 62 58" stroke-width="1.6" opacity=".9"/>
+<path d="M-6 168C36 174 58 214 48 304" stroke-width="6" opacity=".26" filter="url(#g)"/>
+<path d="M-6 168C36 174 58 214 48 304" stroke-width="1.2" opacity=".75"/>
+<path d="M-6 60C40 66 70 96 76 140" stroke-width="5" opacity=".2" filter="url(#g)"/>
+<path d="M-6 60C40 66 70 96 76 140" stroke-width="1" opacity=".6"/>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 300" fill="none">
+<defs><filter id="g" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.2"/></filter>
+<filter id="p" x="-300%" y="-300%" width="700%" height="700%"><feGaussianBlur stdDeviation="2.4"/></filter></defs>
+<circle cx="-8" cy="312" r="78" stroke="#c9bbff" stroke-width="6.0" opacity="0.24" filter="url(#g)"/>
+<circle cx="-8" cy="312" r="78" stroke="#c9bbff" stroke-width="1.2" opacity="0.85" />
+<circle cx="-8" cy="312" r="128" stroke="#c9bbff" stroke-width="5.0" opacity="0.17" filter="url(#g)"/>
+<circle cx="-8" cy="312" r="128" stroke="#c9bbff" stroke-width="1.0" opacity="0.6" />
+<circle cx="-8" cy="312" r="176" stroke="#f4c35a" stroke-width="5.0" opacity="0.17" filter="url(#g)"/>
+<circle cx="-8" cy="312" r="176" stroke="#f4c35a" stroke-width="1.0" opacity="0.62" stroke-dasharray="2 7" stroke-linecap="round"/>
+<circle cx="-8" cy="312" r="226" stroke="#c9bbff" stroke-width="4.5" opacity="0.11" filter="url(#g)"/>
+<circle cx="-8" cy="312" r="226" stroke="#c9bbff" stroke-width="0.9" opacity="0.38" />
+<circle cx="40.0" cy="250.5" r="7.7" fill="#ffffff" opacity=".5" filter="url(#p)"/>
+<circle cx="40.0" cy="250.5" r="3.2" fill="#ffffff"/>
+<circle cx="102.9" cy="248.0" r="10.6" fill="#f4c35a" opacity=".5" filter="url(#p)"/>
+<circle cx="102.9" cy="248.0" r="4.4" fill="#f4c35a"/>
+<circle cx="27.3" cy="189.0" r="5.3" fill="#c9bbff" opacity=".5" filter="url(#p)"/>
+<circle cx="27.3" cy="189.0" r="2.2" fill="#c9bbff"/>
+<circle cx="109.8" cy="181.2" r="7.2" fill="#ffffff" opacity=".5" filter="url(#p)"/>
+<circle cx="109.8" cy="181.2" r="3.0" fill="#ffffff"/>
+<circle cx="201.5" cy="227.3" r="8.6" fill="#c9bbff" opacity=".5" filter="url(#p)"/>
+<circle cx="201.5" cy="227.3" r="3.6" fill="#c9bbff"/>
+<circle cx="94.6" cy="110.6" r="5.3" fill="#f4c35a" opacity=".5" filter="url(#p)"/>
+<circle cx="94.6" cy="110.6" r="2.2" fill="#f4c35a"/>
+<path d="M70 53L71.5 58.5 77 60 71.5 61.5 70 67 68.5 61.5 63 60 68.5 58.5Z" fill="#fff" opacity=".85"/>
+<path d="M150 23L151.1 26.9 155 28 151.1 29.1 150 33 148.9 29.1 145 28 148.9 26.9Z" fill="#fff" opacity=".85"/>
+<path d="M214 128L214.9 131.1 218 132 214.9 132.9 214 136 213.1 132.9 210 132 213.1 131.1Z" fill="#fff" opacity=".85"/>
+</svg>
