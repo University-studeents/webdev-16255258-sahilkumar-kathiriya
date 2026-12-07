@@ -1,0 +1,60 @@
+/* The Cosmos theme: everything that is more than a swap of colours.
+   The colours themselves live in theme.css (one table per theme); this file adds the backdrop, the glow on a struck
+   button and the places where light text on a gold button has to become dark text. Loaded last. */
+
+/* ---------- backdrop: nebula, stars and orbit rings instead of the lightning art ---------- */
+.bg-stars {
+   position: absolute;
+   inset: 0;
+   width: 100%;
+   height: 100%;
+   display: block;
+}
+
+:root[data-theme="storm"] .bg-stars {
+   display: none;
+}
+
+:root[data-theme="cosmos"] .bg-art {
+   background-image: url(../assets/nebula.jpg);
+}
+
+:root[data-theme="cosmos"] .bg-flash {
+   display: none;
+}
+
+:root[data-theme="cosmos"] .bg-swirl--l {
+   background-image: url(../assets/orbit-left.svg);
+}
+
+:root[data-theme="cosmos"] .bg-swirl--r {
+   background-image: url(../assets/orbit-right.svg);
+}
+
+:root[data-theme="cosmos"] .bg-vig {
+   background: radial-gradient(ellipse 66% 86% at 50% 46%, rgb(var(--c-031515) / 0.82) 0%, rgb(var(--c-031515) / 0.72) 42%, rgb(var(--c-031515) / 0.3) 76%, rgb(var(--c-031515) / 0.04) 100%);
+}
+
+/* ---------- gold buttons carry dark text: light text on gold is hard to read ---------- */
+:root[data-theme="cosmos"] .btn--orange,
+:root[data-theme="cosmos"] .cta--orange,
+:root[data-theme="cosmos"] .mini__add,
+:root[data-theme="cosmos"] .price-pill {
+   color: #1c1233;
+   text-shadow: none;
+}
+
+/* ---------- the arrow on drop-down lists is drawn in the stylesheet, so it needs its own violet copy ---------- */
+:root[data-theme="cosmos"] .input--select {
+   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b4a2ff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+/* ---------- keep the backdrop cheap to draw: the nebula holds still (the stars do the moving) ---------- */
+:root[data-theme="cosmos"] .bg-art {
+   animation: none;
+}
+
+:root[data-theme="cosmos"] .bg-haze {
+   animation: none;
+   opacity: 0.8;
+}
