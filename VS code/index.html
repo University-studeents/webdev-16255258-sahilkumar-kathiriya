@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="cosmos">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Your complete wellbeing journey: connect, share and grow.">
+
+    <title>A to Z Wellbeing Hub</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script>
+        try {
+            const savedTheme = localStorage.getItem("az-theme");
+
+            if (savedTheme === "storm" || savedTheme === "cosmos") {
+                document.documentElement.setAttribute(
+                    "data-theme",
+                    savedTheme
+                );
+            }
+        } catch (error) {
+            console.log("Theme preference unavailable.");
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- Main Website Frame -->
+    <div class="frame">
+
+        <!-- Website Screen -->
+        <div class="screen" id="screen">
+
+            <!-- Background Effects -->
+            <div class="screen-bg" aria-hidden="true">
+
+                <span class="bg-art"></span>
+
+                <span class="bg-haze bg-haze--l"></span>
+
+                <span class="bg-haze bg-haze--r"></span>
+
+                <span class="bg-flash"></span>
+
+                <canvas class="bg-stars" id="stars"></canvas>
+
+                <span class="bg-vig"></span>
+
+                <span class="bg-swirl bg-swirl--l"></span>
+
+                <span class="bg-swirl bg-swirl--r"></span>
+
+            </div>
+
+            <!-- Main Scroll Container -->
+            <div class="scroll" id="scroll">
+
+                <!-- Announcement Section -->
+                <div id="announce"></div>
+
+                <!-- Navigation Header -->
+                <div id="header"></div>
+
+                <!-- Dynamic Website Content -->
+                <main id="app" tabindex="-1"></main>
+
+                <!-- Website Footer -->
+                <footer id="footer"></footer>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Notification Container -->
+    <div
+        id="toasts"
+        class="toasts"
+        aria-live="polite">
+    </div>
+
+    <!-- Modal Container -->
+    <div id="modal-root"></div>
+
+    <!-- JavaScript Requirement -->
+    <noscript>
+        <p>
+            A to Z Wellbeing Hub needs JavaScript to run.
+            Please enable JavaScript and reload the page.
+        </p>
+    </noscript>
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
