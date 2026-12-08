@@ -394,3 +394,139 @@
   display: grid;
   gap: 18px;
 }
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.chipopt {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.chipopt input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.chipopt span {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--teal-edge);
+  background: rgba(255, 255, 255, 0.05);
+  font-size: 16px;
+  color: rgb(var(--c-e3ece8));
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.chipopt:hover span {
+  border-color: var(--teal);
+}
+
+.chipopt input:checked+span {
+  background: linear-gradient(180deg, rgb(var(--c-2cc9b9)), rgb(var(--c-0e8f85)));
+  border-color: rgb(var(--c-78fff0) / 0.65);
+  color: rgb(var(--c-f2fffd));
+  box-shadow: 0 0 14px rgb(var(--c-46d9c8) / 0.4);
+}
+
+.chipopt input:focus-visible+span {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.stepper {
+  display: inline-flex;
+  align-items: stretch;
+  width: 100%;
+  max-width: 210px;
+  overflow: hidden;
+  border: 1px solid var(--teal-edge);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.stepper button {
+  flex: none;
+  width: 44px;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--teal);
+}
+
+.stepper button:hover {
+  background: rgb(var(--c-46d9c8) / 0.12);
+}
+
+.stepper .input {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: center;
+  -moz-appearance: textfield;
+}
+
+.stepper .input::-webkit-outer-spin-button,
+.stepper .input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.money {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid var(--teal-edge);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.money:focus-within {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgb(var(--c-46d9c8) / 0.2);
+}
+
+.money__sym {
+  padding: 0 2px 0 14px;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+.money .input {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  padding-left: 6px;
+}
+
+.money--sm {
+  max-width: 132px;
+}
+
+.money--sm .input {
+  height: 36px;
+  font-size: 16px;
+  padding-right: 8px;
+}
+
+.mdbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
