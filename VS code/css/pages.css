@@ -1,0 +1,213 @@
+/* A to Z: styles for everything added after the first screens: the shop and account pages, forms, the admin dashboard,
+   the footer and announcement bar, and the lightning glow on buttons. Loaded after styles.css. */
+
+/* ---------- small shared pieces ---------- */
+.page--narrow {
+  max-width: 880px;
+}
+
+.page--wide {
+  max-width: 1560px;
+}
+
+.lead {
+  max-width: 64ch;
+  margin: -8px auto 26px;
+  text-align: center;
+  font-size: clamp(17px, 1.8vw, 20px);
+  line-height: 1.5;
+  color: rgb(var(--c-cfe0db));
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.t-teal {
+  color: var(--teal);
+}
+
+.t-orange {
+  color: rgb(var(--c-ff9a6c));
+}
+
+.link-btn,
+.linkbtn {
+  padding: 0;
+  color: var(--teal);
+  font: inherit;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.link-btn:hover,
+.linkbtn:hover {
+  color: rgb(var(--c-8ff2e6));
+}
+
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.noimg {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1.16;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.05);
+  color: rgb(var(--c-6f9a93));
+}
+
+.avatar--init {
+  display: inline-grid;
+  place-items: center;
+  font: 500 15px / 1 var(--sans);
+  color: rgb(var(--c-eafffb));
+  background: linear-gradient(160deg, rgb(var(--c-1f7a72)), rgb(var(--c-0c4a46)));
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid;
+  font-size: 13.5px;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+}
+
+.tag--teal {
+  background: rgb(var(--c-277571) / 0.55);
+  border-color: rgb(var(--c-64e6dc) / 0.6);
+  color: rgb(var(--c-dffffb));
+}
+
+.tag--orange {
+  background: rgb(var(--c-6e482b) / 0.7);
+  border-color: rgb(var(--c-f0966e) / 0.7);
+  color: rgb(var(--c-ffe6d4));
+}
+
+.stars {
+  display: inline-flex;
+  gap: 1px;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.star {
+  color: rgba(255, 255, 255, 0.22);
+}
+
+.star.is-on {
+  color: #f6b84a;
+  text-shadow: 0 0 8px rgba(246, 184, 74, 0.5);
+}
+
+.star.is-half {
+  background: linear-gradient(90deg, #f6b84a 50%, rgba(255, 255, 255, 0.22) 50%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 22px 0 16px;
+  font-size: 15.5px;
+  color: var(--muted);
+}
+
+.crumbs a:hover {
+  color: var(--teal);
+}
+
+.crumbs span:last-child {
+  color: rgb(var(--c-e6efec));
+}
+
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 16px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: rgb(var(--c-46d9c8) / 0.08);
+  border: 1px solid var(--teal-edge);
+  font-size: 16.5px;
+  line-height: 1.45;
+  color: rgb(var(--c-dff3ef));
+}
+
+.notice .ico {
+  margin-top: 2px;
+  color: var(--teal);
+}
+
+.notice--warn {
+  background: rgb(var(--c-ee7a4c) / 0.1);
+  border-color: var(--orange-edge);
+  color: rgb(var(--c-ffe7da));
+}
+
+.notice--warn .ico {
+  color: rgb(var(--c-ff9a6c));
+}
+
+.formerr {
+  margin: 0 0 14px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: rgba(224, 72, 47, 0.14);
+  border: 1px solid rgba(240, 112, 90, 0.6);
+  font-size: 16px;
+  color: #ffd2c7;
+}
+
+.status--active,
+.status--paid,
+.status--completed {
+  background: rgba(14, 64, 37, 0.9);
+  border-color: #2f9e5f;
+  color: #7ff0ac;
+}
+
+.status--fulfilled {
+  background: rgb(var(--c-145056) / 0.9);
+  border-color: rgb(var(--c-46c3d1));
+  color: rgb(var(--c-9cf0f7));
+}
+
+.status--draft,
+.status--cancelled {
+  background: rgba(60, 66, 66, 0.85);
+  border-color: #8a9694;
+  color: rgb(var(--c-d4dcda));
+}
+
+.status--refunded,
+.status--suspended {
+  background: rgba(110, 40, 28, 0.85);
+  border-color: #e0795f;
+  color: #ffc3b2;
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 3px solid rgb(var(--c-46d9c8) / 0.25);
+  border-top-color: var(--teal);
+  animation: spin 0.8s linear infinite;
+}
+
