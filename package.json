@@ -1,0 +1,14 @@
+{
+  "name": "atoz-wellbeing-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A to Z Wellbeing Hub: events, workshops, a marketplace, offers, a community and an admin dashboard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset-admin": "node server.js --reset-admin"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
